@@ -1,0 +1,7 @@
+measure_id,measure_name,national_rate_pct,start_date,end_date
+READM_30_AMI,Acute Myocardial Infarction 30-Day Readmission Rate,13.6,07/01/2021,06/30/2024
+READM_30_CABG,Rate of readmission for CABG,10.6,07/01/2021,06/30/2024
+READM_30_COPD,Rate of readmission for COPD patients,18.2,07/01/2021,06/30/2024
+READM_30_HF,Heart Failure 30-Day Readmission Rate,19.7,07/01/2021,06/30/2024
+READM_30_HIP_KNEE,Rate of readmission after hip/knee replacement,4.8,07/01/2021,06/30/2024
+READM_30_PN,Pneumonia 30-Day Readmission Rate,16.0,07/01/2021,06/30/2024
